@@ -69,7 +69,7 @@ export default function DaftarAset() {
   <div className="flex items-center gap-6">
     {/* Slot Logo RSPJ - Clean & Bordered */}
     <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center p-2 border border-slate-100 shadow-sm">
-       <img src="/Logo.png" alt="Logo RSPJ" className="w-full h-auto object-contain" />
+       <img src="/logo.png" alt="Logo RSPJ" className="w-full h-auto object-contain" />
     </div>
     
     <div>

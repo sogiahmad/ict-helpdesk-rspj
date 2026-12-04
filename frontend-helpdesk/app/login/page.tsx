@@ -50,7 +50,7 @@ export default function LoginPage() {
 <div className="w-full max-w-[400px] bg-white/95 backdrop-blur-xl rounded-[32px] shadow-[0_20px_50px_-12px_rgba(0,0,0,0.05)] p-10 border border-white mx-auto relative z-10">        
         <div className="flex flex-col items-center mb-8">
           <img 
-            src="/Logo.png" 
+            src="/logo.png" 
             alt="Logo IHC RSPJ" 
             className="w-24 h-auto mb-4" 
           />

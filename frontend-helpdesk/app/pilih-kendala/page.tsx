@@ -13,7 +13,7 @@ export default function PilihKendala() {
         <div className="bg-white/90 backdrop-blur-xl p-7 rounded-[32px] shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-white/50 flex flex-col md:flex-row justify-between items-center gap-6 transition-all">
           <div className="flex items-center gap-6">
             <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center p-2 border border-slate-100 shadow-sm">
-              <img src="/Logo.png" alt="Logo RSPJ" className="w-full h-auto object-contain" />
+              <img src="/logo.png" alt="Logo RSPJ" className="w-full h-auto object-contain" />
             </div>
             
             <div>

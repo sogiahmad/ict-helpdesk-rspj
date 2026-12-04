@@ -252,7 +252,7 @@ export default function DashboardKetua() {
   {/* Isinya tetep sama kayak sebelumnya */}
   <div className="flex justify-between items-center mb-6">
     <div className="flex items-center gap-4">
-      <img src="/Logo.png" alt="Logo" className="w-16 h-16 object-contain" />
+      <img src="/logo.png" alt="Logo" className="w-16 h-16 object-contain" />
       <div>
         <h1 className="text-2xl font-black text-slate-900 leading-none">ICT HELPDESK REPORT</h1>
         <p className="text-xs font-bold text-slate-500 uppercase tracking-widest mt-1">RS Pertamina Jaya - Jakarta Pusat</p>

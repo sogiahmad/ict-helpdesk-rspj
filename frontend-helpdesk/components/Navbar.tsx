@@ -37,7 +37,7 @@ export default function Navbar() {
         <div className="flex items-center gap-4 group cursor-pointer">
           <div className="relative">
             <div className="w-14 h-14 bg-gradient-to-br from-slate-50 to-slate-100 rounded-2xl flex items-center justify-center p-2.5 border border-slate-200 transition-all duration-500 group-hover:rotate-6 group-hover:shadow-lg">
-              <img src="/Logo.png" alt="Logo RSPJ" className="w-full h-auto object-contain" />
+              <img src="/logo.png" alt="Logo RSPJ" className="w-full h-auto object-contain" />
             </div>
             <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-emerald-500 border-2 border-white rounded-full shadow-sm"></div>
           </div>

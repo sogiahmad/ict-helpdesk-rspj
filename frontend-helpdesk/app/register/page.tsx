@@ -51,7 +51,7 @@ export default function RegisterPage() {
           {/* HEADER SECTION - Sesuai Request Kamu */}
           <div className="flex items-center gap-4 mb-8">
             <div className="w-14 h-14 bg-white rounded-2xl shadow-sm border border-slate-100 flex items-center justify-center p-2.5">
-              <img src="/Logo.png" alt="Logo IHC" className="w-full h-auto object-contain" />
+              <img src="/logo.png" alt="Logo IHC" className="w-full h-auto object-contain" />
             </div>
             <div className="flex-1">
               <h1 className="text-xl font-black text-[#003366] leading-none tracking-tighter">

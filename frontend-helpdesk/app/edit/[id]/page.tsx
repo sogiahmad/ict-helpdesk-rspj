@@ -71,7 +71,7 @@ export default function EditAset() {
         {/* HEADER - Dibuat lebih ramping */}
         <div className="flex items-center gap-4 mb-6 pb-5 border-b border-slate-50">
            <div className="w-12 h-12 bg-white rounded-xl shadow-sm border border-slate-100 flex items-center justify-center p-2">
-              <img src="/Logo.png" alt="Logo" className="w-full h-auto object-contain" />
+              <img src="/logo.png" alt="Logo" className="w-full h-auto object-contain" />
            </div>
            <div>
               <h1 className="text-lg font-black text-[#003366] tracking-tighter uppercase leading-none">
