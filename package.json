@@ -1,0 +1,23 @@
+{
+  "name": "backend-helpdesk",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Syauqi Ahmad",
+  "license": "ISC",
+  "description": "Backend API ICT Helpdesk dan Asset Management RS Pertamina Jaya",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "lucide-react": "^1.8.0",
+    "mysql2": "^3.20.0",
+    "nodemailer": "^8.0.4",
+    "recharts": "^3.8.1",
+    "socket.io": "^4.8.3"
+  }
+}

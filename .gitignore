@@ -1,0 +1,5 @@
+node_modules/
+.env
+frontend-helpdesk/node_modules/
+frontend-helpdesk/.next/
+frontend-helpdesk/.env*

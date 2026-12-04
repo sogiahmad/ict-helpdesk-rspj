@@ -1,0 +1,22 @@
+Nama Akun: ICT Support RS Pertamina Jaya
+Gmail Address: ict.support.rspj@gmail.com
+Password: MonitoringRSPJ2026!
+
+
+Personnel ID (NIP): 100
+Full Name: ICT SYSTEM ADMINISTRATOR
+Email Address: ict.support.rspj@gmail.com
+Password: RSPJ.ADMIN.2026
+
+Personnel ID (NIP): 101
+Full Name: ENG-01: HARDWARE SPECIALIST
+Password: TECH.RSPJ.01
+
+Personnel ID (NIP): 102
+Full Name: ENG-02: HARDWARE SPECIALIST
+Password: TECH.RSPJ.02
+
+
+Personnel ID (NIP): 1103
+Full Name: ENG-03: SOFTWARE & DATABASE
+Password: TECH.RSPJ.03
