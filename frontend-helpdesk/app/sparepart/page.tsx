@@ -22,7 +22,7 @@ export default function InventarisSparepart() {
   // --- 2. REFRESH DATA FUNCTION ---
   const fetchParts = useCallback(() => {
     setLoading(true);
-    fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/spareparts`)
+    fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/spareparts`)
       .then(res => res.json())
       .then(data => {
         setParts(Array.isArray(data) ? data : []);
@@ -35,7 +35,7 @@ export default function InventarisSparepart() {
   const handleSaveNewItem = async (e: React.FormEvent) => {
     e.preventDefault();
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/spareparts`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/spareparts`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),
@@ -55,7 +55,7 @@ export default function InventarisSparepart() {
     if (newStok < 0) return; 
 
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/spareparts/${id}`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/spareparts/${id}`, {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ stok: newStok }),
@@ -83,7 +83,7 @@ export default function InventarisSparepart() {
   // Konfirmasi keamanan standar industri
   if (confirm(`⚠️ Hapus permanently: "${nama}"? Data tidak bisa dikembalikan.`)) {
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/spareparts/${id}`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/spareparts/${id}`, {
         method: "DELETE",
       });
       if (res.ok) {

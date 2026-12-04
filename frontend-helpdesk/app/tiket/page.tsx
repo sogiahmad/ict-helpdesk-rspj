@@ -13,7 +13,7 @@ export default function MonitorTiket() {
   // --- LOGIKA TEKNIS ASLI (TIDAK DIUBAH) ---
   const fetchTiket = () => {
     setLoading(true);
-    fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket`)
+    fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket`)
       .then((res) => res.json())
       .then((data) => {
         setTiket(Array.isArray(data) ? data : []);

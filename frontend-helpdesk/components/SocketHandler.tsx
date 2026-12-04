@@ -9,7 +9,7 @@ export default function SocketHandler() {
     const savedUser = localStorage.getItem("user");
     const user = savedUser ? JSON.parse(savedUser) : null;
 
-    const socket = io(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}`, {
+    const socket = io(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}`, {
       transports: ['websocket'],
       withCredentials: true
     });

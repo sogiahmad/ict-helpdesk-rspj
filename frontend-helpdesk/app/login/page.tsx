@@ -13,7 +13,7 @@ export default function LoginPage() {
     setError("");
 
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/login`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/login`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         // Perubahan: Mengirimkan 'identifier' (berisi nilai dari state nip) agar cocok dengan backend

@@ -16,7 +16,7 @@ export default function ProfilePage() {
     setStatus({ msg: "Sedang memproses...", color: "text-blue-600" });
 
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/ganti-password`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/ganti-password`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ 

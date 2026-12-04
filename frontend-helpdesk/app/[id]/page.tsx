@@ -15,8 +15,8 @@ export default function DetailAsetDirect() {
     try {
       setLoading(true);
       const [resDetail, resHistory] = await Promise.all([
-        fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/aset/${id}`),
-        fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/aset/history/${id}`)
+        fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/aset/${id}`),
+        fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/aset/history/${id}`)
       ]);
 
       if (!resDetail.ok) throw new Error("Aset tidak ditemukan");

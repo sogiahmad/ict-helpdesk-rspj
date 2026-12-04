@@ -8,7 +8,7 @@ export default function ManajemenPegawai() {
   const [filterRole, setFilterRole] = useState("All");
 
   const fetchUsers = () => {
-    fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/users`)
+    fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/users`)
       .then(res => res.json())
       .then(data => {
         setUsers(Array.isArray(data) ? data : []);
@@ -28,7 +28,7 @@ export default function ManajemenPegawai() {
 
   const handleReset = async (nip: string) => {
     if (!confirm(`Security Protocol: Reset credentials for NIP ${nip}?`)) return;
-    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/admin/reset-password`, {
+    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/admin/reset-password`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ nip_target: nip }),

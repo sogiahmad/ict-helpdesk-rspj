@@ -47,7 +47,7 @@ export default function DashboardKetua() {
 
   const fetchStats = async (range: string) => {
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/statistik?range=${range}`);
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/statistik?range=${range}`);
       const data = await res.json();
       
       setStats({
@@ -70,7 +70,7 @@ export default function DashboardKetua() {
 
   const fetchLogs = async () => {
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/logs`);
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/logs`);
       const data = await res.json();
       setLogs(data);
     } catch (error) {
@@ -80,7 +80,7 @@ export default function DashboardKetua() {
 
   const handleShowDetail = async (status: string) => {
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket`);
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket`);
       const allTiket = await res.json();
       const filtered = allTiket.filter((t: any) => 
         status === 'Pending' ? t.status_approval === 'Pending' : t.status_perbaikan === 'Selesai'
@@ -94,7 +94,7 @@ export default function DashboardKetua() {
 
   const handleShowKategoriDetail = async (kategoriName: string) => {
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket`);
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket`);
       const allTiket = await res.json();
       const filtered = allTiket.filter((t: any) => t.tipe_perangkat === kategoriName);
       setModalData(filtered);
@@ -113,8 +113,8 @@ export default function DashboardKetua() {
   try {
     // 1. Ambil data Tiket dan Spareparts (Pakai 's' sesuai backend lu)
     const [resTiket, resSparepart] = await Promise.all([
-      fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket`),
-      fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/spareparts`) // Sudah ditambah 's' biar pas
+      fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket`),
+      fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/spareparts`) // Sudah ditambah 's' biar pas
     ]);
 
     const dataTiket = await resTiket.json();
@@ -169,7 +169,7 @@ export default function DashboardKetua() {
 
   } catch (error) {
     console.error("Gagal export:", error);
-    alert("Gagal ambil data. Pastikan server jalan di http://localhost:5000");
+    alert("Gagal ambil data. Pastikan server jalan di https://backend-helpdesk-rspj.vercel.app");
   }
 };
 
@@ -676,7 +676,7 @@ export default function DashboardKetua() {
     <button 
       onClick={async () => {
         try {
-          const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket`);
+          const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket`);
           const allTiket = await res.json();
           setModalData(allTiket); // Menampilkan semua tanpa filter status 'Selesai'
           setShowModal(true);

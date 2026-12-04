@@ -8,7 +8,7 @@ export default function MyTickets() {
   useEffect(() => {
     // Mengambil data user dari localStorage untuk filter pelapor
     const user = JSON.parse(localStorage.getItem("user") || "{}");
-    fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tickets?pelapor=${user.nama_lengkap}`)
+    fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tickets?pelapor=${user.nama_lengkap}`)
       .then(res => res.json())
       .then(data => {
         setTickets(Array.isArray(data) ? data : []);

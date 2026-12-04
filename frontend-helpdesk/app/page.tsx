@@ -29,7 +29,7 @@ export default function DaftarAset() {
   }
 
   // 2. FETCH DATA: Hanya dijalankan jika user adalah Admin atau Teknisi[cite: 6]
-  fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/aset`)
+  fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/aset`)
     .then((res) => res.json())
     .then((data) => {
       setAset(Array.isArray(data) ? data : []);

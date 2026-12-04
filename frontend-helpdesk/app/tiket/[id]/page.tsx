@@ -23,7 +23,7 @@ export default function DetailTiket() {
     const savedUser = localStorage.getItem("user");
     if (savedUser) setCurrentUser(JSON.parse(savedUser));
 
-    fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket/${id}`)
+    fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket/${id}`)
       .then((res) => res.json())
       .then((data) => {
         setTiket(data);
@@ -44,7 +44,7 @@ export default function DetailTiket() {
       alert("Sesi login berakhir, silakan login ulang.");
       return;
     }
-    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket/${id}`, {
+    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket/${id}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -63,7 +63,7 @@ export default function DetailTiket() {
 
   const handleUpdateProgress = async () => {
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket/progress/${id}`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket/progress/${id}`, {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -73,7 +73,7 @@ export default function DetailTiket() {
       });
       if (res.ok) {
         alert("✅ Progress berhasil diperbarui!");
-        const updated = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket/${id}`).then(r => r.json());
+        const updated = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket/${id}`).then(r => r.json());
         setTiket(updated);
       }
     } catch (error) {
@@ -83,7 +83,7 @@ export default function DetailTiket() {
 
   const handleSelesaikan = async () => {
     if (!confirm("Yakin perbaikan sudah selesai?")) return;
-    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket/progress/${id}`, {
+    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket/progress/${id}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ status_perbaikan: "Selesai", komentar_it: komentar }),
@@ -97,7 +97,7 @@ export default function DetailTiket() {
   const handleHapus = async () => {
     const konfirmasi = confirm("Apakah Anda yakin ingin menghapus tiket ini secara permanen?");
     if (konfirmasi) {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket/${id}`, { method: "DELETE" });
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket/${id}`, { method: "DELETE" });
       if (res.ok) {
         alert("Tiket berhasil dihapus!");
         router.push("/tiket");
@@ -109,7 +109,7 @@ export default function DetailTiket() {
   if (rating === 0) return alert("Pilih bintang dulu, Qi!");
   setIsSubmittingRating(true);
   try {
-    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket/feedback/${id}`, {
+    const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket/feedback/${id}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ rating, feedback_user: feedback }),
@@ -118,7 +118,7 @@ export default function DetailTiket() {
     if (res.ok) {
       alert("Terima kasih atas penilaiannya!");
       // Ambil data tiket terbaru agar state 'tiket.rating' terupdate
-      const updatedData = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/tiket/${id}`).then(r => r.json());
+      const updatedData = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/tiket/${id}`).then(r => r.json());
       setTiket(updatedData); 
     }
   } catch (e) {

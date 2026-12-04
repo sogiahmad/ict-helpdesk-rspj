@@ -20,7 +20,7 @@ export default function SearchAsetPage() {
 
     setLoading(true);
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/aset?search=${search || filterUser || filterLokasi}`);
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || "https://backend-helpdesk-rspj.vercel.app"}/api/aset?search=${search || filterUser || filterLokasi}`);
       const data = await res.json();
       
       const filtered = data.filter((a: any) => {
