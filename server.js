@@ -45,7 +45,10 @@ const db = mysql.createPool({
     database: process.env.DB_NAME || 'db_helpdesk_rspj',
     ssl: process.env.DB_SSL === 'true' ? { rejectUnauthorized: false } : undefined,
     waitForConnections: true,
-    connectionLimit: 10,
+    connectionLimit: 3,
+    connectTimeout: 10000,
+    enableKeepAlive: true,
+    keepAliveInitialDelay: 0,
     queueLimit: 0
 });
 
